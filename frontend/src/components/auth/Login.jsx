@@ -16,6 +16,7 @@ function Login() {
   const handleSubmit = (event) => {
     event.preventDefault()
     // Connect this form to the authentication API when it is available.
+    localStorage.setItem('teacore-role', role)
     navigate('/home')
   }
 
